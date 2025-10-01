@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-height: 100vh;
+}
+
+.card{
+    background-color: #fefefe;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 15px;
+    width: 360px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.image img{
+    width: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 1rem;
+}
+
+.description h1{
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 0.9rem;
+}
+
+.describe{
+    color: #555;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+}
+
+.plan{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f9fe;
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.annual {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+}
+
+.plan-title{
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.plan-price{
+    color: #777;
+}
+
+.change{
+    color: blue;
+    text-decoration: underline;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.change:hover{
+    color: darkblue;
+}
+
+.actions{
+    display: flex;
+    flex-direction: column;
+}
+
+.proceed{
+    padding: 0.8rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    background-color: blue;
+    color: white;
+    border: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.proceed:hover{
+    color: aqua;
+    background-color: darkblue;
+}
+
+.cancel{
+    background: none;
+    border: none;
+    color: gray;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cancel:hover{
+    color: black;
+}
